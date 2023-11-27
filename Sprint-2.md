@@ -10,3 +10,4 @@ Administreses Repræsentere Inholder Associeret Oversigt Se Læses Måler Tilfø
 
 UML Diagram
 
+![OOPWorkshopUML](https://github.com/AndersManfredLarsen/OOP-Workshop/assets/79012710/123ecfda-a951-46ec-968c-cb33e397417c)
